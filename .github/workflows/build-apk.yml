@@ -1,5 +1,5 @@
 
-name: Build Cell Locator Iran APK
+name: build cell locator iran apk
 
 'on':
 workflow_dispatch:
